@@ -1,0 +1,26 @@
+Hurtownie Danych - Projekt - ActiveGearDWH
+
+Lista źródeł danych:
+https://www.kaggle.com/datasets/cnezhmar/sporting-goods-store
+
+Krótki opis źródeł:
+
+Dane wykorzystane w projekcie pochodzą z platformy Kaggle i dotyczą działalności sklepu sportowego oferującego rowery, akcesoria, odzież sportową oraz części. Zestaw danych opisuje sprzedaż, klientów, produkty oraz regiony sprzedaży. Dane te zostały wykorzystane jako źródło do zaprojektowania i wdrożenia hurtowni danych dla firmy e-commerce „ActiveGear”.
+
+Po przygotowaniu danych do importu zestaw składał się z czterech plików CSV:
+- customer.csv - zawiera dane klientów: identyfikator klienta, imię, nazwisko, datę urodzenia, płeć, dochód roczny, wykształcenie, zawód, informacje o gospodarstwie domowym, lokalizację klienta oraz datę pierwszego zakupu.
+- product.csv - zawiera dane produktów: identyfikator produktu, nazwę produktu, kategorię, podkategorię, koszt standardowy, kolor, cenę katalogową, liczbę dni produkcji, linię produktu, model oraz datę rozpoczęcia sprzedaży.
+- territories.csv - zawiera dane dotyczące regionów sprzedaży: identyfikator regionu sprzedaży, region, kraj oraz grupę krajów/obszar.
+- sales.csv - zawiera dane transakcyjne: identyfikator produktu, datę zamówienia, datę wysyłki, identyfikator klienta, identyfikator regionu sprzedaży, numer zamówienia, numer pozycji zamówienia, liczbę zamówionych sztuk, cenę jednostkową, koszt produktu, wartość sprzedaży oraz kwotę podatku.
+
+Dane źródłowe umożliwiają analizę sprzedaży w różnych przekrojach, np. według czasu, produktów, klientów oraz regionów sprzedaży. Z tego powodu zostały wykorzystane do budowy modelu hurtowni danych w postaci schematu gwiazdy.
+
+Cel biznesowy:
+
+Zaprojektowanie i wdrożenie hurtowni danych dla firmy e-commerce „ActiveGear”, specjalizującej się w sprzedaży sprzętu sportowego. Głównym celem biznesowym tworzonej hurtowni jest zintegrowanie rozproszonych danych transakcyjnych, aby umożliwić zarządowi firmy:
+
+a) Analizę sprzedaży – śledzenie przychodów, kosztów oraz marży w różnych przekrojach, np. według kategorii produktów, regionów czy czasu.
+
+b) Zrozumienie zachowań klientów – identyfikację trendów zakupowych oraz najpopularniejszych produktów w poszczególnych sezonach.
+
+c) Optymalizację raportowania – zastąpienie ręcznego generowania zestawień zautomatyzowanym procesem, co pozwoli na szybkie tworzenie kluczowych raportów analitycznych wspierających codzienne decyzje biznesowe.
